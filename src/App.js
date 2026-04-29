@@ -29,7 +29,7 @@ app.use(cors({
 
 const limiter = rateLimit({
   windowMs: 1 * 60 * 1000, 
-  max: 10,
+  max: 5,
   message: "Too many requests, please try again later"
 });
 
